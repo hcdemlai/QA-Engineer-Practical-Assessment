@@ -1,0 +1,17 @@
+{
+  "name": "reqres-playwright-api-framework",
+  "version": "1.0.0",
+  "description": "Professional Playwright API testing framework with TypeScript for ReqRes.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^22.9.0",
+    "dotenv": "^16.6.1",
+    "typescript": "^5.6.3"
+  }
+}

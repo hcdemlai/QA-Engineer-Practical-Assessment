@@ -1,0 +1,17 @@
+{
+  "name": "saucedemo-playwright-ts-framework",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript end-to-end automation framework for SauceDemo",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^25.3.3",
+    "typescript": "^5.9.2"
+  }
+}
